@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BoxDesign 包装工坊公开演示：调整简化纸盒的比例、旋转 3D 样盒并查看结构概念。">
+  <title>BoxDesign · 包装工坊公开演示</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <header class="masthead shell">
+    <a class="brand" href="./index.html" aria-label="BoxDesign 演示首页">
+      <svg class="brand-mark" viewBox="0 0 36 36" aria-hidden="true"><path d="m18 7 10 6v11l-10 6-10-6V13l10-6Zm0 12 10-6m-10 6v11m0-11-10-6"/></svg>
+      <span>BoxDesign <small>福悦包装工坊</small></span>
+    </a>
+    <span class="release"><i></i> 公开演示 <span>01</span></span>
+  </header>
+
+  <main class="shell">
+    <section class="intro" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow"><span>01</span> &nbsp; / &nbsp; PACKAGING FORM STUDY</p>
+        <h1 id="page-title">从平面到<span>立体。</span></h1>
+      </div>
+      <p class="intro-note">拖动转一圈，再改一改比例。用一个简化纸盒，看看包装结构怎样从平面变成立体。</p>
+    </section>
+
+    <section class="demo" aria-labelledby="demo-title">
+      <div class="workbench">
+        <div class="stage" id="stage" data-mode="preview">
+          <div class="stage-meta"><span>FIG. 01</span><span id="figure-label">3D 外观预览</span></div>
+          <svg id="figure" viewBox="0 0 640 440" role="img" aria-labelledby="figure-title" preserveAspectRatio="xMidYMid meet">
+            <title id="figure-title">可旋转的简化纸盒外观</title>
+            <defs><radialGradient id="floor-shadow"><stop stop-color="#33101a" stop-opacity=".28"/><stop offset="1" stop-color="#33101a" stop-opacity="0"/></radialGradient></defs>
+            <g id="art"></g>
+          </svg>
+          <div class="stage-foot"><span id="gesture-hint">拖动旋转 · 或使用角度滑杆</span><span>概念样盒 / 非生产文件</span></div>
+        </div>
+      </div>
+
+      <aside class="controls" aria-label="演示操作">
+        <div class="control-title"><div><p class="eyebrow">SAMPLE 01</p><h2 id="demo-title">简化插口盒</h2></div><button type="button" id="reset" class="reset">重置</button></div>
+        <div class="view-selector" role="group" aria-label="切换演示视图">
+          <button type="button" id="view-preview" aria-pressed="true">3D 预览</button>
+          <button type="button" id="view-diagram" aria-pressed="false">展开概念</button>
+        </div>
+        <p class="scale-note">数字为相对比例，不代表毫米尺寸。</p>
+        <div class="sliders">
+          <div class="slider"><div><label for="width">宽 <span>W</span></label><output id="width-out" for="width">70</output></div><input id="width" type="range" min="45" max="105" value="70"></div>
+          <div class="slider"><div><label for="depth">深 <span>D</span></label><output id="depth-out" for="depth">42</output></div><input id="depth" type="range" min="24" max="76" value="42"></div>
+          <div class="slider"><div><label for="height">高 <span>H</span></label><output id="height-out" for="height">98</output></div><input id="height" type="range" min="65" max="135" value="98"></div>
+          <div class="slider angular" id="angle-row"><div><label for="angle">旋转角度</label><output id="angle-out" for="angle">−26°</output></div><input id="angle" type="range" min="-180" max="180" value="-26"></div>
+        </div>
+        <p class="controls-foot">仅用于理解外形和结构。演示不生成 1:1 刀版或印前文件。</p>
+      </aside>
+    </section>
+
+    <section class="offers" aria-labelledby="offers-title">
+      <h2 id="offers-title">体验与合作</h2>
+      <article><p class="eyebrow">01 / PUBLIC</p><h3>公开体验</h3><p>体验基础调参、3D 外观和展开概念。不用注册，也不必上传图稿。</p></article>
+      <article><p class="eyebrow">02 / ADVANCED</p><h3>高级功能</h3><p>完整盒型库、高级渲染、生产刀版及印前输出不随公开版提供，按付费方案开放。</p></article>
+      <article><p class="eyebrow">03 / PARTNERSHIP</p><h3>商业合作</h3><p>定制盒型、企业接入和商业授权单独洽谈。可通过已有福悦业务渠道联系，或查看 <a href="https://github.com/docor-ops">GitHub 资料页</a>。</p></article>
+    </section>
+  </main>
+
+  <footer class="site-footer shell"><span>BoxDesign · FYUO 福悦包装工坊</span><span>PUBLIC DEMO / 01</span></footer>
+  <noscript><p class="shell">需要启用 JavaScript 才能交互操作样盒。</p></noscript>
+</body>
+</html>
